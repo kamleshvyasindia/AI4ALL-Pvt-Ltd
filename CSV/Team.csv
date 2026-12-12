@@ -1,0 +1,101 @@
+Employee ID,Employee Name,Designation,Gender,Employee Status,Last Working Day,Employee Type,Reporting Manager,Project Name  [auto],Project Code  [auto],Location,Annual CTC (₹),Date of Joining,Deployment Status  [auto]
+AI4-001,Saurabh Iyer,Partner,Male,Serving,,FTE,,,,Mumbai,10000000,01-May-2025,Leadership
+AI4-002,Vinay Menon,Director,Male,Serving,,FTE,Saurabh Iyer,,,Bengaluru,6879000,01-May-2025,Leadership
+AI4-003,Ayaan Iyer,Senior Manager,Male,Serving,,FTE,Vinay Menon,,,Chennai,4550000,01-May-2025,Leadership
+AI4-004,Tushar Malhotra,Senior Manager,Male,Serving,,FTE,Vinay Menon,,,Delhi NCR,5041000,01-May-2025,Leadership
+AI4-005,Pranav Pillai,Manager,Male,Serving,,FTE,Ishaan Ghosh,AI curriculum and student bootcamps,AI4-TRN-2614,Chennai,2256000,01-May-2025,Deployed
+AI4-006,Vidya Kapoor,Manager,Female,Serving,,FTE,Parth Iyer,Skilling portal AI apps (12 apps),AI4-APP-2609,Lucknow,2302000,01-May-2025,Deployed
+AI4-007,Varun Nair,Manager,Male,Serving,,FTE,Parth Iyer,Skilling portal AI apps (12 apps),AI4-APP-2609,Lucknow,2470000,01-May-2025,Deployed
+AI4-008,Divya Yadav,Manager,Female,Serving,,FTE,Isha Ghosh,Field-ops and billing apps (9 apps),AI4-APP-2615,Hyderabad,2508000,01-May-2025,Deployed
+AI4-009,Kabir Agarwal,Senior Consultant,Male,Serving,,FTE,Sameer Rao,Pharmacovigilance case-intake apps,AI4-APP-2616,Ahmedabad,1195000,01-May-2025,Deployed
+AI4-010,Ayaan Mishra,Senior Consultant,Male,Resigned,09-Jan-2027,FTE,Anirudh Das,Merchandising and pricing apps (8 apps),AI4-APP-2611,Mumbai,1211000,01-May-2025,Deployed
+AI4-011,Rajat Bhatt,Senior Consultant,Male,Serving,,FTE,Sneha Rathore,Procurement and quality apps (6 apps),AI4-APP-2618,Pune,1268000,01-May-2025,Deployed
+AI4-012,Rashmi Rao,Consultant,Female,Serving,,FTE,Charu Saxena,Skilling portal AI apps (12 apps),AI4-APP-2609,Lucknow,556000,01-May-2025,Deployed
+AI4-013,Karan Chatterjee,Consultant,Male,Serving,,FTE,Arnav Desai,,,Mumbai,613000,01-May-2025,Bench
+AI4-014,Kabir Kulkarni,Consultant,Male,Serving,,FTE,Yash Yadav,AI for MSME supervisors,AI4-TRN-2617,Ahmedabad,546000,01-May-2025,Deployed
+AI4-015,Tanvi Pandey,Analyst,Female,Serving,,FTE,Pooja Desai,,,Delhi NCR,270000,01-May-2025,Bench
+AI4-016,Saurabh Verma,Analyst,Male,Serving,,FTE,Anirudh Bhatt,,,Pune,288000,01-May-2025,Bench
+AI4-017,Ayaan Pillai,Analyst,Male,Serving,,FTE,Yash Yadav,AI for MSME supervisors,AI4-TRN-2617,Ahmedabad,272000,01-May-2025,Deployed
+AI4-018,Rashmi Pillai,Intern,Female,Serving,,FTC,Anirudh Bhatt,,,Ahmedabad,216000,03-May-2025,Bench
+AI4-019,Akash Bhatia,Intern,Male,Serving,,FTC,Ankit Kapoor,,,Pune,214000,02-Jun-2025,Bench
+AI4-020,Bhavna Kulkarni,Analyst,Female,Serving,,FTE,Harsh Kapoor,GenAI academy - all regions (Phase 2),AI4-TRN-2610,Bengaluru,275000,27-Jun-2025,Deployed
+AI4-021,Divya Sharma,Analyst,Female,Serving,,FTE,Arnav Desai,,,Ahmedabad,318000,01-Jul-2025,Bench
+AI4-022,Nandini Bhatia,Intern,Prefer not to say,Serving,,FTC,Arnav Desai,,,Delhi NCR,202000,20-Jul-2025,Bench
+AI4-023,Ishita Rathore,Analyst,Female,Serving,,FTE,Pallavi Pandey,Field-ops and billing apps (9 apps),AI4-APP-2615,Hyderabad,330000,21-Jul-2025,Deployed
+AI4-024,Harsh Rao,Senior Consultant,Male,Serving,,FTE,Charu Saxena,Skilling portal AI apps (12 apps),AI4-APP-2609,Lucknow,1090000,14-Aug-2025,Deployed
+AI4-025,Riya Kulkarni,Intern,Female,Serving,,FTC,Pooja Desai,,,Delhi NCR,183000,20-Aug-2025,Bench
+AI4-026,Dhruv Rao,Analyst,Male,Serving,,FTE,Shruti Sen,Procurement and quality apps (6 apps),AI4-APP-2618,Pune,329000,24-Aug-2025,Deployed
+AI4-027,Isha Ghosh,Senior Manager,Female,Serving,,FTE,Karan Naidu,,,Ahmedabad,4862000,11-Sep-2025,Leadership
+AI4-028,Om Agarwal,Analyst,Male,Serving,,FTE,Ritu Yadav,Field-ops and billing apps (9 apps),AI4-APP-2615,Hyderabad,313000,23-Sep-2025,Deployed
+AI4-029,Charu Banerjee,Analyst,Female,Serving,,FTE,Megha Pandey,Merchandising and pricing apps (8 apps),AI4-APP-2611,Mumbai,273000,27-Sep-2025,Deployed
+AI4-030,Rohan Ghosh,Analyst,Male,Serving,,FTE,Pooja Desai,,,Mumbai,279000,17-Oct-2025,Bench
+AI4-031,Divya Chatterjee,Intern,Female,Serving,,FTC,Ishaan Sharma,,,Chennai,206000,21-Oct-2025,Bench
+AI4-032,Sandeep Nair,Analyst,Male,Serving,,FTC,Ankit Kapoor,,,Ahmedabad,285000,05-Nov-2025,Bench
+AI4-033,Pooja Malhotra,Analyst,Female,Serving,,FTE,Anirudh Das,Merchandising and pricing apps (8 apps),AI4-APP-2611,Mumbai,293000,06-Nov-2025,Deployed
+AI4-034,Vidya Verma,Analyst,Female,Serving,,FTE,Pranav Pillai,AI curriculum and student bootcamps,AI4-TRN-2614,Chennai,270000,12-Nov-2025,Deployed
+AI4-035,Ishaan Sharma,Manager,Male,Serving,,FTE,Parth Iyer,,,Delhi NCR,2518000,15-Nov-2025,Bench
+AI4-036,Neha Pillai,Consultant,Female,Serving,,FTE,Shruti Sen,Procurement and quality apps (6 apps),AI4-APP-2618,Pune,625000,15-Nov-2025,Deployed
+AI4-037,Shreya Menon,Senior Consultant,Female,Serving,,FTE,Pooja Desai,,,Bengaluru,1140000,19-Nov-2025,Bench
+AI4-038,Nandini Rathore,Consultant,Female,Serving,,FTE,Anirudh Rao,GenAI academy - all regions (Phase 2),AI4-TRN-2610,Bengaluru,601000,22-Nov-2025,Deployed
+AI4-039,Harsh Rathore,Analyst,Male,Serving,,FTE,Anirudh Rao,GenAI academy - all regions (Phase 2),AI4-TRN-2610,Bengaluru,275000,05-Dec-2025,Deployed
+AI4-040,Parth Iyer,Senior Manager,Male,Serving,,FTE,Karan Naidu,,,Hyderabad,4996000,13-Dec-2025,Leadership
+AI4-041,Nidhi Patel,Consultant,Prefer not to say,Serving,,FTC,Pooja Desai,,,Mumbai,572000,13-Dec-2025,Bench
+AI4-042,Vinay Naidu,Consultant,Male,Serving,,FTE,Ankit Kapoor,,,Hyderabad,602000,15-Dec-2025,Bench
+AI4-043,Saanvi Bose,Analyst,Female,Serving,,FTE,Vidya Kapoor,Skilling portal AI apps (12 apps),AI4-APP-2609,Lucknow,275000,17-Dec-2025,Deployed
+AI4-044,Sakshi Reddy,Senior Consultant,Female,Serving,,FTE,Ankit Kapoor,,,Hyderabad,1105000,19-Dec-2025,Bench
+AI4-045,Anirudh Bhatt,Manager,Male,Serving,,FTE,Harsh Reddy,,,Lucknow,2704000,20-Dec-2025,Bench
+AI4-046,Kritika Reddy,Consultant,Female,Serving,,FTE,Ankit Kapoor,,,Lucknow,542000,23-Dec-2025,Bench
+AI4-047,Harsh Kapoor,Manager,Male,Serving,,FTE,Tushar Malhotra,GenAI academy - all regions (Phase 2),AI4-TRN-2610,Bengaluru,2708000,27-Dec-2025,Deployed
+AI4-048,Shruti Agarwal,Manager,Female,Serving,,FTE,Tushar Malhotra,Hospital network apps (6 apps),AI4-APP-2613,Hyderabad,2261000,30-Dec-2025,Deployed
+AI4-049,Yash Yadav,Manager,Male,Serving,,FTE,Ayaan Iyer,AI for MSME supervisors,AI4-TRN-2617,Ahmedabad,2280000,04-Jan-2026,Deployed
+AI4-050,Komal Desai,Consultant,Female,Serving,,FTE,Rohan Menon,Hospital network apps (6 apps),AI4-APP-2613,Hyderabad,656000,04-Jan-2026,Deployed
+AI4-051,Megha Pandey,Manager,Female,Serving,,FTE,Ishaan Ghosh,Merchandising and pricing apps (8 apps),AI4-APP-2611,Mumbai,2729000,08-Jan-2026,Deployed
+AI4-052,Tanvi Yadav,Senior Consultant,Female,Serving,,FTE,Vidya Kapoor,Skilling portal AI apps (12 apps),AI4-APP-2609,Lucknow,1195000,08-Jan-2026,Deployed
+AI4-053,Rohan Menon,Manager,Male,Serving,,FTE,Parth Iyer,Hospital network apps (6 apps),AI4-APP-2613,Hyderabad,2324000,11-Jan-2026,Deployed
+AI4-054,Pooja Desai,Manager,Female,Serving,,FTE,Isha Ghosh,,,Bengaluru,2629000,19-Jan-2026,Bench
+AI4-055,Sneha Bhatia,Consultant,Female,Serving,,FTE,Divya Yadav,Field-ops and billing apps (9 apps),AI4-APP-2615,Hyderabad,589000,27-Jan-2026,Deployed
+AI4-056,Pooja Chauhan,Manager,Female,Serving,,FTE,Ayaan Iyer,Weekend AI for working professionals - Cohort 5,AI4-TRN-2612,Delhi NCR,2270000,10-Feb-2026,Deployed
+AI4-057,Karan Mishra,Intern,Male,Serving,,FTC,Ankit Kapoor,,,Hyderabad,195000,11-Feb-2026,Bench
+AI4-058,Arnav Joshi,Senior Consultant,Male,Serving,,FTE,Anirudh Bhatt,,,Bengaluru,1289000,24-Feb-2026,Bench
+AI4-059,Kavya Mukherjee,Consultant,Female,Serving,,FTE,Anirudh Bhatt,,,Bengaluru,636000,27-Feb-2026,Bench
+AI4-060,Sneha Rathore,Manager,Female,Serving,,FTE,Ishaan Ghosh,Procurement and quality apps (6 apps),AI4-APP-2618,Pune,2478000,11-Mar-2026,Deployed
+AI4-061,Tushar Joshi,Intern,Male,Serving,,FTC,Ishaan Sharma,,,Hyderabad,219000,16-Mar-2026,Bench
+AI4-062,Aarti Krishnan,Analyst,Female,Serving,,FTC,Sneha Rathore,Procurement and quality apps (6 apps),AI4-APP-2618,Pune,271000,18-Mar-2026,Deployed
+AI4-063,Pallavi Pandey,Manager,Female,Serving,,FTE,Ayaan Iyer,Field-ops and billing apps (9 apps),AI4-APP-2615,Hyderabad,2540000,20-Mar-2026,Deployed
+AI4-064,Harsh Reddy,Senior Manager,Male,Serving,,FTE,Karan Naidu,,,Pune,5025000,31-Mar-2026,Leadership
+AI4-065,Karan Naidu,Director,Male,Serving,,FTE,Saurabh Iyer,,,Chennai,6839000,01-Apr-2026,Leadership
+AI4-066,Om Rathore,Analyst,Male,Serving,,FTE,Kartik Shah,AI curriculum and student bootcamps,AI4-TRN-2614,Chennai,323000,03-Apr-2026,Deployed
+AI4-067,Nandini Bose,Intern,Female,Serving,,FTC,Arnav Desai,,,Delhi NCR,206000,05-Apr-2026,Bench
+AI4-068,Kavya Kapoor,Senior Consultant,Female,Serving,,FTE,Pranav Pillai,AI curriculum and student bootcamps,AI4-TRN-2614,Chennai,1176000,12-Apr-2026,Deployed
+AI4-069,Vikram Chopra,Analyst,Male,Serving,,FTE,Varun Nair,Skilling portal AI apps (12 apps),AI4-APP-2609,Lucknow,308000,29-Apr-2026,Deployed
+AI4-070,Kartik Sen,Senior Consultant,Male,Serving,,FTE,Ishaan Sharma,,,Ahmedabad,1238000,07-May-2026,Bench
+AI4-071,Manish Chauhan,Analyst,Male,Resigned,06-Feb-2027,FTE,Shruti Agarwal,Hospital network apps (6 apps),AI4-APP-2613,Hyderabad,313000,11-May-2026,Deployed
+AI4-072,Anirudh Rao,Manager,Male,Serving,,FTE,Harsh Reddy,GenAI academy - all regions (Phase 2),AI4-TRN-2610,Bengaluru,2474000,15-May-2026,Deployed
+AI4-073,Rashmi Naidu,Intern,Female,Serving,,FTC,Anirudh Bhatt,,,Hyderabad,209000,18-May-2026,Bench
+AI4-074,Shreya Saxena,Intern,Female,Serving,,FTC,Pooja Desai,,,Chennai,215000,23-May-2026,Bench
+AI4-075,Kunal Nair,Consultant,Male,Serving,,FTE,Shruti Agarwal,Hospital network apps (6 apps),AI4-APP-2613,Hyderabad,620000,28-May-2026,Deployed
+AI4-076,Anirudh Saxena,Analyst,Male,Serving,,FTE,Ishaan Sharma,,,Lucknow,328000,07-Jun-2026,Bench
+AI4-077,Sameer Singh,Analyst,Male,Serving,,FTC,Ishaan Sharma,,,Ahmedabad,321000,07-Jun-2026,Bench
+AI4-078,Vivaan Sharma,Senior Consultant,Male,Serving,,FTE,Pallavi Pandey,Field-ops and billing apps (9 apps),AI4-APP-2615,Hyderabad,1206000,10-Jun-2026,Deployed
+AI4-079,Mohit Singh,Senior Consultant,Male,Serving,,FTE,Rohan Menon,Hospital network apps (6 apps),AI4-APP-2613,Hyderabad,1279000,13-Jun-2026,Deployed
+AI4-080,Ishaan Ghosh,Senior Manager,Male,Serving,,FTE,Vinay Menon,,,Hyderabad,4872000,19-Jun-2026,Leadership
+AI4-081,Pooja Chatterjee,Consultant,Female,Serving,,FTE,Sameer Rao,Pharmacovigilance case-intake apps,AI4-APP-2616,Ahmedabad,656000,24-Jun-2026,Deployed
+AI4-082,Anirudh Das,Manager,Male,Serving,,FTE,Ishaan Ghosh,Merchandising and pricing apps (8 apps),AI4-APP-2611,Mumbai,2323000,26-Jun-2026,Deployed
+AI4-083,Aditya Rathore,Analyst,Male,Serving,,FTE,Kartik Shah,AI curriculum and student bootcamps,AI4-TRN-2614,Chennai,314000,30-Jun-2026,Deployed
+AI4-084,Siddharth Kapoor,Consultant,Male,Serving,,Retainer,Divya Yadav,Field-ops and billing apps (9 apps),AI4-APP-2615,Hyderabad,658000,02-Jul-2026,Deployed
+AI4-085,Ritu Yadav,Manager,Female,Serving,,FTE,Isha Ghosh,Field-ops and billing apps (9 apps),AI4-APP-2615,Hyderabad,2293000,05-Jul-2026,Deployed
+AI4-086,Rahul Mehta,Senior Consultant,Male,Resigned,23-Jan-2027,FTE,Harsh Kapoor,GenAI academy - all regions (Phase 2),AI4-TRN-2610,Bengaluru,1116000,05-Jul-2026,Deployed
+AI4-087,Arnav Desai,Manager,Male,Serving,,FTE,Harsh Reddy,,,Lucknow,2568000,09-Jul-2026,Bench
+AI4-088,Charu Saxena,Manager,Female,Serving,,FTE,Isha Ghosh,Skilling portal AI apps (12 apps),AI4-APP-2609,Lucknow,2311000,28-Jul-2026,Deployed
+AI4-089,Dhruv Mehta,Intern,Male,Serving,,FTC,Ankit Kapoor,,,Delhi NCR,199000,28-Jul-2026,Bench
+AI4-090,Tushar Chopra,Consultant,Male,Serving,,FTE,Varun Nair,Skilling portal AI apps (12 apps),AI4-APP-2609,Lucknow,572000,02-Aug-2026,Deployed
+AI4-091,Shruti Sen,Manager,Female,Serving,,FTE,Ayaan Iyer,Procurement and quality apps (6 apps),AI4-APP-2618,Pune,2309000,15-Aug-2026,Deployed
+AI4-092,Sameer Rao,Manager,Male,Serving,,FTE,Harsh Reddy,Pharmacovigilance case-intake apps,AI4-APP-2616,Ahmedabad,2428000,17-Aug-2026,Deployed
+AI4-093,Payal Bose,Consultant,Female,Serving,,FTC,Ishaan Sharma,,,Pune,601000,20-Aug-2026,Bench
+AI4-094,Tushar Chatterjee,Intern,Male,Serving,,FTC,Arnav Desai,,,Lucknow,183000,22-Aug-2026,Bench
+AI4-095,Rashmi Verma,Consultant,Female,Serving,,FTE,Megha Pandey,Merchandising and pricing apps (8 apps),AI4-APP-2611,Mumbai,593000,20-Sep-2026,Deployed
+AI4-096,Deepak Naidu,Consultant,Male,Serving,,FTE,Pooja Chauhan,Weekend AI for working professionals - Cohort 5,AI4-TRN-2612,Delhi NCR,651000,20-Sep-2026,Deployed
+AI4-097,Pranav Deshpande,Senior Consultant,Male,Serving,,FTE,Arnav Desai,,,Delhi NCR,1194000,29-Sep-2026,Bench
+AI4-098,Pallavi Kapoor,Intern,Female,Serving,,FTC,Anirudh Bhatt,,,Mumbai,218000,20-Oct-2026,Bench
+AI4-099,Kartik Shah,Manager,Male,Serving,,FTE,Tushar Malhotra,AI curriculum and student bootcamps,AI4-TRN-2614,Chennai,2279000,21-Oct-2026,Deployed
+AI4-100,Ankit Kapoor,Manager,Male,Serving,,FTE,Tushar Malhotra,,,Pune,2692000,12-Nov-2026,Bench

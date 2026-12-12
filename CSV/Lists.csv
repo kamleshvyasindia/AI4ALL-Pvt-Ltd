@@ -1,0 +1,9 @@
+Designation,Gender,Employee Status,Employee Type,Project Type,Sales Stage,Win Probability (per Sales Stage),Service Line,Client Segment,Action Status
+Intern,Male,Serving,FTE,Time & Material,Opportunity Identified,10%,AI Training,B2B,Open
+Analyst,Female,Resigned,FTC,Outcome Based,First Interaction,20%,AI Application,B2C,In Progress
+Consultant,Other,,Retainer,,Proposal Sent,40%,,,Done
+Senior Consultant,Prefer not to say,,,,Negotiation,60%,,,
+Manager,,,,,Verbal Commit,80%,,,
+Senior Manager,,,,,Awarded - To Be Started,100%,,,
+Director,,,,,Lost / Dropped,0%,,,
+Partner,,,,,,,,,
